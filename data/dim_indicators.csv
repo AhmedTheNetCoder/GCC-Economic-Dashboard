@@ -1,0 +1,23 @@
+indicator_code,indicator_name,category,unit,description
+NY.GDP.MKTP.CD,GDP (current US$),Economic Output,USD,Gross Domestic Product at current prices
+NY.GDP.MKTP.KD.ZG,GDP growth (annual %),Economic Output,%,Annual percentage growth rate of GDP
+NY.GDP.PCAP.CD,GDP per capita (current US$),Economic Output,USD,GDP divided by midyear population
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),Economic Output,%,Annual percentage growth rate of GDP per capita
+NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),Trade,%,Exports as percentage of GDP
+NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),Trade,%,Imports as percentage of GDP
+BN.CAB.XOKA.CD,Current account balance (BoP current US$),Trade,USD,Current account balance
+TG.VAL.TOTL.GD.ZS,Merchandise trade (% of GDP),Trade,%,Sum of exports and imports of goods
+SL.UEM.TOTL.ZS,Unemployment total (% of labor force),Employment,%,Share of labor force without work
+SL.TLF.TOTL.IN,Labor force total,Employment,People,Total labor force
+SL.TLF.CACT.ZS,Labor force participation rate (% of population 15+),Employment,%,Labor force participation rate
+FP.CPI.TOTL.ZG,Inflation consumer prices (annual %),Prices,%,Annual percentage change in consumer price index
+NY.GDP.DEFL.KD.ZG,Inflation GDP deflator (annual %),Prices,%,Annual percentage change in GDP deflator
+SP.POP.TOTL,Population total,Demographics,People,Total population
+SP.POP.GROW,Population growth (annual %),Demographics,%,Annual population growth rate
+NY.GDP.PETR.RT.ZS,Oil rents (% of GDP),Energy,%,Oil rents as percentage of GDP
+EG.USE.PCAP.KG.OE,Energy use (kg of oil equivalent per capita),Energy,kg,Energy use per capita
+GC.REV.XGRT.GD.ZS,Revenue excluding grants (% of GDP),Fiscal,%,Government revenue excluding grants
+GC.XPN.TOTL.GD.ZS,Expense (% of GDP),Fiscal,%,Government expense as percentage of GDP
+BX.KLT.DINV.WD.GD.ZS,Foreign direct investment net inflows (% of GDP),Investment,%,FDI net inflows as percentage of GDP
+ST.INT.ARVL,International tourism number of arrivals,Tourism,People,Number of international tourist arrivals
+ST.INT.RCPT.CD,International tourism receipts (current US$),Tourism,USD,International tourism receipts

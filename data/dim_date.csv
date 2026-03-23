@@ -1,0 +1,25 @@
+year,decade,period,is_pandemic,is_oil_crisis,description
+2000,2000s,Pre-2008,No,No,Early 2000s growth
+2001,2000s,Pre-2008,No,No,Post-dot-com
+2002,2000s,Pre-2008,No,No,Recovery period
+2003,2000s,Pre-2008,No,No,Iraq War impact
+2004,2000s,Pre-2008,No,No,Oil boom begins
+2005,2000s,Pre-2008,No,No,High oil prices
+2006,2000s,Pre-2008,No,No,Peak oil prices
+2007,2000s,Pre-2008,No,No,Pre-crisis peak
+2008,2000s,Financial Crisis,No,No,Global Financial Crisis
+2009,2000s,Financial Crisis,No,No,Crisis recovery
+2010,2010s,Post-2008,No,No,Recovery begins
+2011,2010s,Post-2008,No,No,Arab Spring
+2012,2010s,Post-2008,No,No,Stable growth
+2013,2010s,Post-2008,No,No,Continued growth
+2014,2010s,Post-2008,No,Yes,Oil price crash begins
+2015,2010s,Oil Crisis,No,Yes,Low oil prices
+2016,2010s,Oil Crisis,No,Yes,Oil price recovery
+2017,2010s,Post-2008,No,No,Moderate recovery
+2018,2010s,Post-2008,No,No,Stable period
+2019,2010s,Post-2008,No,No,Pre-pandemic
+2020,2020s,COVID-19,Yes,No,COVID-19 pandemic
+2021,2020s,Post-COVID,Yes,No,Pandemic recovery
+2022,2020s,Post-COVID,No,No,Strong recovery
+2023,2020s,Post-COVID,No,No,Current year

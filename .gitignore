@@ -1,0 +1,28 @@
+# Power BI
+*.pbix.tmp
+*.pbix.TMP
+~$*.pbix
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.idea/
+.vscode/
+*.suo
+*.user
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Logs
+*.log
